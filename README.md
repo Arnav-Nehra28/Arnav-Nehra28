@@ -5,13 +5,6 @@ I build scalable backend systems, containerized CI/CD pipelines, and reinforceme
 
 ---
 
-## 🔭 What I'm Working On
-
-- Building a **Prometheus/Grafana/node_exporter** monitoring stack for remote Ubuntu VPS servers (SSH tunnels)
-- Setting up **GitHub Actions CI/CD** for a React Native app → Android Play Store + iOS TestFlight
-- Expanding [ACOS](https://github.com/Arnav-Nehra28/ACOS) with ML-driven risk scoring, simulation prediction, and agent routing
-
----
 
 ## 🛠 Tech Stack
 
