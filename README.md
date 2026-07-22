@@ -1,53 +1,117 @@
-# Hi, I'm Arnav Nehra 👋
+<div align="center">
 
-**Computer Science Undergraduate & DevOps Engineer** — Python, Cloud Infrastructure, and AI/ML.  
-I build scalable backend systems, containerized CI/CD pipelines, and reinforcement learning models.
+<img src="./banner.png" width="100%" />
 
----
+<br/>
 
+# Hey there, I'm **Arnav Nehra** <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
+
+<br/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Computer+Science+Undergraduate+%26+DevOps+Engineer;Python+%7C+Cloud+Infrastructure+%7C+AI%2FML;Building+Scalable+Systems+%26+RL+Models;Containerized+CI%2FCD+Pipelines" alt="Typing SVG" /></a>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnav-nehra)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnavnehra05@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arnav-Nehra28)
+[![Profile Views](https://komarev.com/ghpvc/?username=Arnav-Nehra28&style=for-the-badge&color=0e75b6)](https://github.com/Arnav-Nehra28)
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🛠 Tech Stack
 
-**Languages & Frameworks**
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,nodejs,react,nestjs,fastapi,flask" />
+#### Languages & Frameworks
+<img src="https://skillicons.dev/icons?i=python,c,cpp,nodejs,react,nestjs,fastapi,flask&theme=dark" />
 
-**DevOps, Cloud & Infrastructure**
+#### DevOps, Cloud & Infrastructure
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,ansible,githubactions,jenkins,prometheus,grafana,linux,bash&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,ansible,githubactions,jenkins,prometheus,grafana,linux,bash" />
+#### Data & ML
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
 
-**Data & ML**
+#### Databases
+<img src="https://skillicons.dev/icons?i=postgres,redis,sqlite&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
+</div>
 
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,sqlite" />
-
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📌 Featured Projects
 
-| Project | Description |
-|---|---|
-| [AI-Based-Deadline-Aware-OS-Scheduler](https://github.com/Arnav-Nehra28/AI-Based-Deadline-Aware-OS-Scheduler) | RL cloud task scheduler (MaskablePPO + cross-attention) trained on Google Cloud traces. 51% fewer deadline misses vs. SJF baseline. |
-| [ACOS](https://github.com/Arnav-Nehra28/ACOS) | Multi-agent AI orchestration system — 20+ specialized agents, FastAPI backend, ML risk/simulation engines, SBERT embeddings, Postgres + Redis. |
-| [image_upscaling_devops](https://github.com/Arnav-Nehra28/image_upscaling_devops) | RealESRGAN image upscaler with Flask + FastAPI microservices, Docker Compose, GitHub Actions CI/CD, and Helm/K8s deployment charts. |
-| [portfolio](https://github.com/Arnav-Nehra28/portfolio) | 3D interactive portfolio — Three.js particle networks, scroll-driven animations, GPU-adaptive rendering, Vite. |
+<table>
+<tr>
+<td width="50%">
 
----
+### 🧠 [AI-Based Deadline-Aware OS Scheduler](https://github.com/Arnav-Nehra28/AI-Based-Deadline-Aware-OS-Scheduler)
+RL cloud task scheduler using **MaskablePPO + cross-attention**, trained on Google Cloud traces. Achieves **51% fewer deadline misses** vs. SJF baseline.
 
+`Python` `PyTorch` `Gymnasium` `Stable-Baselines3` `GitHub Actions`
+
+</td>
+<td width="50%">
+
+### 🤖 [ACOS](https://github.com/Arnav-Nehra28/ACOS)
+Multi-agent AI orchestration system — **20+ specialized agents**, FastAPI backend, ML risk/simulation engines, SBERT embeddings, Postgres + Redis.
+
+`Python` `FastAPI` `PostgreSQL` `Redis` `SBERT`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🖼️ [Image Upscaling DevOps](https://github.com/Arnav-Nehra28/image_upscaling_devops)
+**RealESRGAN** image upscaler with Flask + FastAPI microservices, Docker Compose, GitHub Actions CI/CD, and Helm/K8s deployment charts.
+
+`Python` `FastAPI` `Docker` `Kubernetes` `Helm`
+
+</td>
+<td width="50%">
+
+### 🌐 [Portfolio](https://github.com/Arnav-Nehra28/portfolio)
+Cinematic 3D portfolio — **Three.js** particle networks, scroll-driven animations, GPU-adaptive rendering, reduced-motion support.
+
+`JavaScript` `Three.js` `Vite` `WebGL`
+
+</td>
+</tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🏆 Achievements & Certifications
 
-- **Publication:** Presented and published *"Enhancing Cloud Security"* at the IEEE CICN-2025 conference (NIT Goa).
-- **Certifications:** AWS Academy Graduate (Cloud Foundations), Google Cloud Computing Foundations.
-- **Milestones:** GATE 2025 (Computer Science) Qualified.
+<div align="center">
 
----
+| 🏅 Achievement | 📋 Details |
+|---|---|
+| 📄 **IEEE Publication** | Presented *"Enhancing Cloud Security"* at IEEE CICN-2025 (NIT Goa) |
+| ☁️ **AWS Certified** | AWS Academy Graduate — Cloud Foundations |
+| 🌐 **Google Cloud** | Google Cloud Computing Foundations |
+| 🎓 **GATE 2025** | Computer Science — Qualified |
 
-## 📫 Contact
+</div>
 
-- 📧 **Email:** arnavnehra05@gmail.com
-- 💼 **LinkedIn:** [arnav-nehra](https://www.linkedin.com/in/arnav-nehra)
-- 🐙 **GitHub:** [Arnav-Nehra28](https://github.com/Arnav-Nehra28)
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<div align="center">
+
+### 💬 Let's Connect
+
+<br/>
+
+*I'm open to collaborations, internships, and conversations about DevOps, AI/ML, and systems engineering.*
+
+[![LinkedIn](https://img.shields.io/badge/-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnav-nehra)
+[![Email](https://img.shields.io/badge/-Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnavnehra05@gmail.com)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=100&section=footer" width="100%"/>
+
+</div>
