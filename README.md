@@ -44,14 +44,6 @@ I build scalable backend systems, containerized CI/CD pipelines, and reinforceme
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arnav-Nehra28&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnav-Nehra28&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</div>
-
----
 
 ## 🏆 Achievements & Certifications
 
