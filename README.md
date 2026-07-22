@@ -1,7 +1,7 @@
 # Hi, I'm Arnav Nehra 👋
 
-**Software Developer** — Python, DevOps, and backend systems.  
-I build AI schedulers, multi-agent systems, ML pipelines, and CI/CD automation.
+**Computer Science Undergraduate & DevOps Engineer** — Python, Cloud Infrastructure, and AI/ML.  
+I build scalable backend systems, containerized CI/CD pipelines, and reinforcement learning models.
 
 ---
 
@@ -17,11 +17,11 @@ I build AI schedulers, multi-agent systems, ML pipelines, and CI/CD automation.
 
 **Languages & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=python,nodejs,react,nestjs,fastapi,flask" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,nodejs,react,nestjs,fastapi,flask" />
 
-**DevOps & Infrastructure**
+**DevOps, Cloud & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=docker,githubactions,prometheus,grafana,linux,bash" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,ansible,githubactions,jenkins,prometheus,grafana,linux,bash" />
 
 **Data & ML**
 
@@ -50,6 +50,14 @@ I build AI schedulers, multi-agent systems, ML pipelines, and CI/CD automation.
   <img src="https://github-readme-stats.vercel.app/api?username=Arnav-Nehra28&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnav-Nehra28&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </div>
+
+---
+
+## 🏆 Achievements & Certifications
+
+- **Publication:** Presented and published *"Enhancing Cloud Security"* at the IEEE CICN-2025 conference (NIT Goa).
+- **Certifications:** AWS Academy Graduate (Cloud Foundations), Google Cloud Computing Foundations.
+- **Milestones:** GATE 2025 (Computer Science) Qualified.
 
 ---
 
