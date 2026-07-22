@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=180&section=header&text=Arnav%20Nehra&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20Undergraduate%20%26%20DevOps%20Engineer&descSize=16&descColor=58A6FF&descAlignY=55&animation=twinkling" width="100%"/>
+# Hey there, I'm Arnav Nehra <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
+
+### Computer Science Undergraduate & DevOps Engineer
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=550&lines=Python+%7C+Cloud+Infrastructure+%7C+AI%2FML;Building+Scalable+Systems+%26+RL+Models;Containerized+CI%2FCD+Pipelines;DevOps+%7C+Monitoring+%7C+Automation" alt="Typing SVG" /></a>
 
@@ -102,9 +104,5 @@ Cinematic 3D portfolio — **Three.js** particle networks, scroll-driven animati
 [![Portfolio](https://img.shields.io/badge/-Visit_My_Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white)](https://arnavnehra.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnav-nehra)
 [![Email](https://img.shields.io/badge/-Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnavnehra05@gmail.com)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,24,30&height=100&section=footer" width="100%"/>
 
 </div>
